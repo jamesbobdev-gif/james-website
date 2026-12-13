@@ -33,53 +33,75 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<meta name="theme-color" content="#0f0a2a">
+<meta name="theme-color" content="#e3c98f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0908" media="(prefers-color-scheme: dark)">
 <meta name="author" content="James Fartro">
-<link rel="preload" href="fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="rain" aria-hidden="true"></canvas>
-<main class="page">
-  <header>
-    <h1 class="name">James Fartro<span class="cursor">_</span></h1>
-    <p class="lead">Hi, I'm James. I build apps and tools, mostly to fix problems I have myself.</p>
-  </header>
-
-  <section>
-    <h2>projects</h2>
-    <div class="project">
-      <h3>Romulus</h3>
-      <p>A to-do app for my computer and phone with an AI helper that can do tasks for me, like finding flights or filling out forms.</p>
-      <p class="meta">Windows + Android · Electron · JavaScript</p>
-      <a class="gh" href="https://jamesbobdev-gif.github.io/Romulus/" target="_blank" rel="noopener">Website ↗</a>
-      <a class="gh" href="https://github.com/jamesbobdev-gif/romulus-releases" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Download on GitHub ↗</a>
+<main>
+  <div class="hero">
+    <div class="scene" aria-hidden="true">
+      <div class="stars"></div>
+      <div class="orb"></div>
+      <svg class="dunes" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" focusable="false">
+        <defs>
+          <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop class="g-near-top" offset="0"/><stop class="g-near-end" offset="1"/></linearGradient>
+        </defs>
+        <path class="d-far" d="M0 262C180 240 330 232 520 252S860 282 1040 250S1320 232 1440 246V520H0Z"/>
+        <path class="d-far2" d="M0 318C140 300 260 286 400 296C520 304 600 338 740 330C860 322 900 292 1010 284C1160 274 1300 312 1440 300V520H0Z"/>
+        <path class="d-mid" d="M0 372C200 372 380 340 560 318C680 304 760 300 880 322C1040 352 1220 372 1440 352V520H0Z"/>
+        <path class="d-shade" d="M0 372C200 372 380 340 560 318C620 311 665 306 700 305C640 372 690 440 600 520H0Z"/>
+        <path class="d-figure" d="M877 323L878.7 311.5Q880 309 881.3 311.5L883.6 323ZM880 305.2a2 2 0 1 0 .01 0Z"/>
+        <path class="d-near-shade" d="M0 446C220 414 420 402 640 424C860 446 1040 464 1440 414V520H0Z"/>
+        <path fill="url(#near)" d="M0 452C220 420 420 408 640 430C860 452 1040 470 1440 420V520H0Z"/>
+      </svg>
+      <div class="haze"></div>
+      <div class="sand sand-a"></div>
+      <div class="sand sand-b"></div>
     </div>
-    <div class="project">
-      <h3>My Feed</h3>
-      <p>A YouTube page that shows only new videos from channels I pick. No recommendations, no Shorts.</p>
-      <p class="meta">Runs on my computer · Python · HTML</p>
-      <a class="gh" href="https://github.com/jamesbobdev-gif/yt-feed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code on GitHub ↗</a>
-    </div>
-    <p class="all-projects"><a href="projects/">See all projects →</a></p>
-  </section>
+    <header>
+      <h1 class="name">James Fartro</h1>
+      <p class="lead">Hi, I'm James. I build apps and tools, mostly to fix problems I have myself.</p>
+    </header>
+  </div>
+  <div class="page">
+    <section>
+      <h2>projects</h2>
+      <div class="project">
+        <h3>Romulus</h3>
+        <p>A to-do app for my computer and phone with an AI helper that can do tasks for me, like finding flights or filling out forms.</p>
+        <p class="meta">Windows + Android · Electron · JavaScript</p>
+        <a class="gh" href="https://jamesbobdev-gif.github.io/Romulus/" target="_blank" rel="noopener">Website ↗</a>
+        <a class="gh" href="https://github.com/jamesbobdev-gif/romulus-releases" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Download on GitHub ↗</a>
+      </div>
+      <div class="project">
+        <h3>My Feed</h3>
+        <p>A YouTube page that shows only new videos from channels I pick. No recommendations, no Shorts.</p>
+        <p class="meta">Runs on my computer · Python · HTML</p>
+        <a class="gh" href="https://github.com/jamesbobdev-gif/yt-feed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code on GitHub ↗</a>
+      </div>
+      <p class="all-projects"><a href="projects/">See all projects →</a></p>
+    </section>
 
-  <section>
-    <h2>résumé</h2>
-    <p>Want my résumé? Email me and I'll send it to you.</p>
-    <!-- The address is put together by script.js so it isn't sitting in the HTML for spam bots. -->
-    <a class="gh mail" id="resume-request" data-user="me" data-domain="jamesfartro.com" data-subject="Résumé request" href="#">Request my résumé</a>
-  </section>
+    <section>
+      <h2>résumé</h2>
+      <p>Want my résumé? Email me and I'll send it to you.</p>
+      <!-- The address is put together by script.js so it isn't sitting in the HTML for spam bots. -->
+      <a class="gh mail" id="resume-request" data-user="me" data-domain="jamesfartro.com" data-subject="Résumé request" href="#">Request my résumé</a>
+    </section>
 
-  <section>
-    <h2>find me</h2>
-    <p class="links">
-      <a href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener">GitHub</a>
-    </p>
-  </section>
+    <section>
+      <h2>find me</h2>
+      <p class="links">
+        <a href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </section>
 
-  <footer>© <span id="year">2026</span> James Fartro</footer>
+    <footer>© <span id="year">2026</span> James Fartro</footer>
+  </div>
 </main>
 <script src="script.js"></script>
 </body>

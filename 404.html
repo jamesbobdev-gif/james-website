@@ -8,17 +8,37 @@
 <title>Page not found · James Fartro</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="preload" href="/fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<canvas id="rain" aria-hidden="true"></canvas>
-<main class="page">
-  <header>
-    <h1 class="name">404<span class="cursor">_</span></h1>
-    <p class="lead">This page doesn't exist.</p>
-    <p class="links pdf"><a href="/">Go to the home page →</a></p>
-  </header>
+<main>
+  <div class="hero">
+    <div class="scene" aria-hidden="true">
+      <div class="stars"></div>
+      <div class="orb"></div>
+      <svg class="dunes" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" focusable="false">
+        <defs>
+          <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop class="g-near-top" offset="0"/><stop class="g-near-end" offset="1"/></linearGradient>
+        </defs>
+        <path class="d-far" d="M0 262C180 240 330 232 520 252S860 282 1040 250S1320 232 1440 246V520H0Z"/>
+        <path class="d-far2" d="M0 318C140 300 260 286 400 296C520 304 600 338 740 330C860 322 900 292 1010 284C1160 274 1300 312 1440 300V520H0Z"/>
+        <path class="d-mid" d="M0 372C200 372 380 340 560 318C680 304 760 300 880 322C1040 352 1220 372 1440 352V520H0Z"/>
+        <path class="d-shade" d="M0 372C200 372 380 340 560 318C620 311 665 306 700 305C640 372 690 440 600 520H0Z"/>
+        <path class="d-figure" d="M877 323L878.7 311.5Q880 309 881.3 311.5L883.6 323ZM880 305.2a2 2 0 1 0 .01 0Z"/>
+        <path class="d-near-shade" d="M0 446C220 414 420 402 640 424C860 446 1040 464 1440 414V520H0Z"/>
+        <path fill="url(#near)" d="M0 452C220 420 420 408 640 430C860 452 1040 470 1440 420V520H0Z"/>
+      </svg>
+      <div class="haze"></div>
+      <div class="sand sand-a"></div>
+      <div class="sand sand-b"></div>
+    </div>
+    <header>
+      <h1 class="name">404</h1>
+      <p class="lead">This page doesn't exist.</p>
+      <p class="links pdf"><a href="/">Go to the home page →</a></p>
+    </header>
+  </div>
 </main>
 <script src="/script.js"></script>
 </body>

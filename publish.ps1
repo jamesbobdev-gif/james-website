@@ -19,7 +19,7 @@ $files = @(
   "404.html",
   "favicon.ico",
   "fonts\ibm-plex-sans.woff2",
-  "fonts\pixelify-sans.woff2",
+  "fonts\cinzel.woff2",
   "images\share.png",
   "images\icon-192.png",
   "images\apple-touch-icon.png",

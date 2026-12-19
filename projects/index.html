@@ -6,10 +6,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Projects · James Fartro</title>
-<meta name="description" content="Projects by James Fartro: Romulus, a to-do app with an AI helper; My Feed, a YouTube feed with no recommendations; and Daily Scroll, coming soon.">
+<meta name="description" content="Projects by James Fartro: side projects Romulus, My Feed and Daily Scroll, plus things he’s built at work, including an advisor payout system, Slack bots for help desk tickets and meeting summaries, and AI receptionist skills.">
 <link rel="canonical" href="https://jamesfartro.com/projects/">
 <meta property="og:title" content="Projects · James Fartro">
-<meta property="og:description" content="Apps and tools I've built: Romulus, My Feed, and Daily Scroll.">
+<meta property="og:description" content="Side projects (Romulus, My Feed, Daily Scroll) and things I’ve built at work: an advisor payout system, Slack bots for help desk tickets and meeting summaries, and AI receptionist skills.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jamesfartro.com/projects/">
 <meta property="og:site_name" content="James Fartro">
@@ -21,54 +21,141 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/images/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<meta name="theme-color" content="#E6CB94" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B0A10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0A14" media="(prefers-color-scheme: dark)">
 <meta name="author" content="James Fartro">
-<link rel="preload" href="/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<script src="/theme.js"></script>
 </head>
 <body>
-<header class="hero">
-  <p class="mono"><a href="/">← James Fartro</a></p>
-  <h1 class="name">Projects</h1>
-  <p class="lead">Apps and tools I've built, mostly to fix problems I had myself.</p>
-</header>
-<main class="page">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <section class="project card">
-    <h2>Romulus <span class="status">available</span></h2>
-    <p>A to-do app for my computer and phone with an AI helper built in. I write a task the way I'd tell a person, like "find the cheapest flight to Denver," and it does the work. It always asks before it buys, sends, or books anything.</p>
-    <ul class="points">
-      <li>Lists for my own to-dos, school assignments, and work</li>
-      <li>Works with Claude, ChatGPT, Gemini, or an AI running on my own computer</li>
-      <li>Syncs between my computer and phone</li>
-    </ul>
-    <p class="meta">Windows + Android · Electron · JavaScript</p>
-    <a class="gh" href="https://jamesbobdev-gif.github.io/Romulus/" target="_blank" rel="noopener">Website ↗</a>
-    <a class="gh" href="https://github.com/jamesbobdev-gif/romulus-releases" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Download on GitHub ↗</a>
-  </section>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">James Fartro</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#experience">Experience</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <div class="nav-social">
+        <a href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener">GitHub</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-  <section class="project card">
-    <h2>My Feed <span class="status">open source</span></h2>
-    <p>A YouTube page that only shows new videos from channels I pick. No homepage, no recommendations, no Shorts. It has a separate music tab that plays audio only.</p>
-    <ul class="points">
-      <li>Add a channel by pasting its link or @handle</li>
-      <li>Watched videos fade out so I know what's new</li>
-      <li>Runs on my own computer, no API key needed</li>
-    </ul>
-    <p class="meta">Runs on my computer · Python · HTML</p>
-    <a class="gh" href="https://github.com/jamesbobdev-gif/yt-feed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code on GitHub ↗</a>
-  </section>
+  <main id="main" class="wrap">
+    <section class="hero hero-sub">
+      <p class="eyebrow"><a href="/">← home</a></p>
+      <h1 class="name">Projects<span class="dot">.</span></h1>
+      <p class="intro">Apps and tools I’ve built, mostly to fix problems I had myself, plus a few things I’ve built at work.</p>
+    </section>
 
-  <section class="project card">
-    <h2>Daily Scroll <span class="status">coming soon</span></h2>
-    <p>An app for checking social media on my own terms: one place for YouTube, Instagram, TikTok, Facebook, Twitch, and Snapchat, with a daily time limit.</p>
-    <p class="meta">Windows + phone + browser · Node.js · in development</p>
-  </section>
+    <section class="hl-butter">
+      <p class="eyebrow">on my own time</p>
+      <h2>Side projects</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-head"><h3>Romulus</h3><span class="tag">available</span></div>
+          <p>A to-do app for my computer and phone with an AI helper built in. I write a task the way I’d tell a person, like “find the cheapest flight to Denver,” and it does the work. It always asks before it buys, sends, or books anything.</p>
+          <ul class="points">
+            <li>Lists for my own to-dos, school assignments, and work</li>
+            <li>Works with Claude, ChatGPT, Gemini, or an AI running on my own computer</li>
+            <li>Syncs between my computer and phone</li>
+          </ul>
+          <p class="stack">Windows + Android · Electron · JavaScript</p>
+          <div class="btns">
+            <a class="btn" href="https://jamesbobdev-gif.github.io/Romulus/" target="_blank" rel="noopener">Website ↗</a>
+            <a class="btn" href="https://github.com/jamesbobdev-gif/romulus-releases" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Download on GitHub ↗</a>
+          </div>
+        </article>
 
-  <footer>© <span id="year">2026</span> James Fartro</footer>
-</main>
-<script src="/script.js"></script>
+        <article class="card">
+          <div class="card-head"><h3>My Feed</h3><span class="tag">open source</span></div>
+          <p>A YouTube page that only shows new videos from channels I pick. No homepage, no recommendations, no Shorts. It has a separate music tab that plays audio only.</p>
+          <ul class="points">
+            <li>Add a channel by pasting its link or @handle</li>
+            <li>Watched videos fade out so I know what’s new</li>
+            <li>Runs on my own computer, no API key needed</li>
+          </ul>
+          <p class="stack">Runs on my computer · Python · HTML</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/jamesbobdev-gif/yt-feed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code on GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>Daily Scroll</h3><span class="tag soon">coming soon</span></div>
+          <p>An app for checking social media on my own terms: one place for YouTube, Instagram, TikTok, Facebook, Twitch, and Snapchat, with a daily time limit.</p>
+          <p class="stack">Windows + phone + browser · Node.js · in development</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="hl-mint">
+      <p class="eyebrow">at my internship</p>
+      <h2>Built at work</h2>
+      <p>These are internal to the firm, so there’s nothing public to link to.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-head"><h3>Advisor payout system</h3><span class="tag">internal</span></div>
+          <p>Reads the weekly payout spreadsheet uploaded to Slack, works out each advisor’s payout, and emails every advisor their own statement through the Microsoft Graph API. It runs on AWS EC2 as a hardened systemd service, with duplicate-send protection, atomic logging and certificate-based authentication, and saves the finance team 10+ hours a week.</p>
+          <p class="stack">Python · AWS EC2 · systemd · Microsoft Graph · Slack API</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>Help Desk Slack bot</h3><span class="tag soon">in progress</span></div>
+          <p>Gives each staff member a private Help Desk channel for their NinjaOne tickets. A new message opens a ticket, replies in a thread sync back to Ninja as comments, and Slack attachments go onto the ticket.</p>
+          <p class="stack">Slack Bolt · Socket Mode · NinjaOne</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>Meeting summary pipeline</h3><span class="tag">internal</span></div>
+          <p>Sends Zocks meeting summaries to the meeting host in Slack. The host picks who should get it from an interactive menu, the bot emails it through Microsoft 365, and it sends reminders if a summary sits. Socket Mode means there are no inbound endpoints to expose.</p>
+          <p class="stack">Zocks · Slack API · Microsoft 365</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>Commission reconciliation</h3><span class="tag soon">in progress</span></div>
+          <p>A payout-automation platform for third-party advisor commissions. It matches bank credits against provider statements and checks that the itemized amounts add up before anything is paid out.</p>
+          <p class="stack">Bank and provider statement reconciliation</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>AdvicePay payout summary</h3><span class="tag">internal</span></div>
+          <p>Builds the AdvicePay payout summary automatically, replacing a spreadsheet someone used to put together by hand.</p>
+          <p class="stack">AdvicePay</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>AI receptionist skills</h3><span class="tag">internal</span></div>
+          <p>Call-handling skills for the firm’s Zoom AI Receptionist: urgent trade routing, account-lookup restrictions, Medicare open-enrollment questions with HIPAA guardrails, prospect qualification, scheduling and staff routing. After reading real call transcripts I rewrote the intake flow so it takes a name, callback number and message in one turn.</p>
+          <p class="stack">Zoom Virtual Agent</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>Client file reorganization</h3><span class="tag">internal</span></div>
+          <p>Moved client files exported from ImageSilo into a standard Box folder structure, with a file-naming convention that operations staff can pull apart with Excel formulas.</p>
+          <p class="stack">Box · Excel</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head"><h3>AI at the firm</h3><span class="tag">internal</span></div>
+          <p>Led the Claude Enterprise rollout to the Operations team and deployed a self-hosted LLM to take on high-volume tasks.</p>
+          <p class="stack">Claude Enterprise · self-hosted LLM</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot"><span>© <span id="year">2026</span> James Fartro</span><span>Made by hand</span></footer>
+
+  <script src="/script.js"></script>
 </body>
 </html>

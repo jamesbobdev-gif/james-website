@@ -1,87 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>James Fartro</title>
-<meta name="description" content="James Fartro builds apps and tools, mostly to fix problems he has himself. Projects include Romulus, My Feed, and Daily Scroll.">
-<link rel="canonical" href="https://jamesfartro.com/">
-<meta property="og:title" content="James Fartro">
-<meta property="og:description" content="Apps and tools I build: Romulus, My Feed, and Daily Scroll.">
-<meta property="og:type" content="profile">
-<meta property="og:url" content="https://jamesfartro.com/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "James Fartro",
-  "url": "https://jamesfartro.com/",
-  "image": "https://jamesfartro.com/images/share.png",
-  "sameAs": [
-    "https://github.com/jamesbobdev-gif"
-  ]
-}
-</script>
-<meta property="og:site_name" content="James Fartro">
-<meta property="og:image" content="https://jamesfartro.com/images/share.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="James Fartro">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<meta name="theme-color" content="#E6CB94" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B0A10" media="(prefers-color-scheme: dark)">
-<meta name="author" content="James Fartro">
-<link rel="preload" href="fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>James Fartro</title>
+  <meta name="description" content="James Fartro studies business economics, automates finance and IT work as an intern, and builds apps like Romulus and My Feed.">
+  <meta name="author" content="James Fartro">
+  <link rel="canonical" href="https://jamesfartro.com/">
+  <meta property="og:title" content="James Fartro">
+  <meta property="og:description" content="Business economics student and IT &amp; finance intern who automates back-office work and builds apps like Romulus and My Feed.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://jamesfartro.com/">
+  <meta property="og:site_name" content="James Fartro">
+  <meta property="og:image" content="https://jamesfartro.com/images/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="James Fartro">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "James Fartro",
+    "url": "https://jamesfartro.com/",
+    "image": "https://jamesfartro.com/images/share.png",
+    "sameAs": [
+      "https://github.com/jamesbobdev-gif"
+    ]
+  }
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0A0A14" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
 </head>
 <body>
-<header class="hero">
-  <p class="mono">Apps &amp; tools</p>
-  <h1 class="name">James Fartro</h1>
-  <p class="lead">Hi, I'm James. I build apps and tools, mostly to fix problems I have myself.</p>
-</header>
-<main class="page">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <section>
-    <h2>projects</h2>
-    <div class="project card">
-      <h3>Romulus</h3>
-      <p>A to-do app for my computer and phone with an AI helper that can do tasks for me, like finding flights or filling out forms.</p>
-      <p class="meta">Windows + Android · Electron · JavaScript</p>
-      <a class="gh" href="https://jamesbobdev-gif.github.io/Romulus/" target="_blank" rel="noopener">Website ↗</a>
-      <a class="gh" href="https://github.com/jamesbobdev-gif/romulus-releases" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Download on GitHub ↗</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./">James Fartro</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="projects/">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-social">
+        <a href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener">GitHub</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="i-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="i-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
     </div>
-    <div class="project card">
-      <h3>My Feed</h3>
-      <p>A YouTube page that shows only new videos from channels I pick. No recommendations, no Shorts.</p>
-      <p class="meta">Runs on my computer · Python · HTML</p>
-      <a class="gh" href="https://github.com/jamesbobdev-gif/yt-feed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code on GitHub ↗</a>
-    </div>
-    <p class="all-projects"><a href="projects/">See all projects →</a></p>
-  </section>
+  </header>
 
-  <section>
-    <h2>résumé</h2>
-    <p>Want my résumé? Email me and I'll send it to you.</p>
-    <!-- The address is put together by script.js so it isn't sitting in the HTML for spam bots. -->
-    <a class="gh primary" id="resume-request" data-user="me" data-domain="jamesfartro.com" data-subject="Résumé request" href="#">Request my résumé</a>
-  </section>
+  <main id="main" class="wrap">
 
-  <section>
-    <h2>find me</h2>
-    <p class="links">
-      <a href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener">GitHub</a>
-    </p>
-  </section>
+    <section class="hero">
+      <div class="hero-top">
+        <img class="avatar" src="images/avatar.svg" alt="" width="56" height="56">
+        <p class="status"><span class="live" aria-hidden="true"></span>Currently building Daily Scroll</p>
+      </div>
+      <h1 class="name">James Fartro<span class="dot">.</span></h1>
+      <p class="intro">Hi, I’m James. I study <mark class="hl-lav">business economics</mark>, automate <mark class="hl-mint">finance and IT work</mark> as an intern at a financial services firm, and <mark class="hl-butter">build apps</mark> to fix problems I have myself.</p>
+      <p>Right now I’m also helping a few small businesses with finance and tech problems, for free. If something’s been bugging you, <a href="#contact">get in touch</a>.</p>
+      <p class="quick-links">
+        <a href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="#contact">Request my résumé</a>
+      </p>
+    </section>
 
-  <footer>© <span id="year">2026</span> James Fartro</footer>
-</main>
-<script src="script.js"></script>
+    <section id="experience" class="hl-mint">
+      <p class="eyebrow">where I’ve worked</p>
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li class="tl-item now">
+          <div class="tl-head"><h3>IT and Finance Intern</h3><span class="org">Financial services firm</span></div>
+          <p class="tl-meta">May 2025 – Present</p>
+          <ul class="tl-points">
+            <li>Built an automated advisor payout system in Python on AWS EC2: it reads the weekly payout spreadsheet from Slack, works out each advisor’s payout and emails them their own statement, saving the finance team 10+ hours a week.</li>
+            <li>Building a Slack Help Desk bot that gives every staff member a private channel for their NinjaOne tickets, with replies synced back to Ninja.</li>
+            <li>Built a pipeline that sends Zocks meeting summaries to the host in Slack, lets them pick recipients, and emails the summary through Microsoft 365.</li>
+            <li>Built and tested call-handling skills for the firm’s Zoom AI Receptionist, from urgent trade routing to Medicare open-enrollment questions with HIPAA guardrails.</li>
+            <li>Led the Claude Enterprise rollout to the Operations team, deployed a self-hosted LLM, and supported the firm-wide NinjaOne and Slack rollouts.</li>
+            <li>Reconcile QuickBooks against Stripe payouts line by line and process monthly third-party advisor payouts; cross-trained as backup for the accounting role.</li>
+          </ul>
+          <details class="tl-more">
+            <summary>See everything I’ve worked on here</summary>
+            <div class="tl-groups">
+              <h4>Automation &amp; software</h4>
+              <ul class="tl-points">
+                <li>Advisor payout system in Python on AWS EC2. It parses the weekly payout spreadsheets uploaded to Slack, calculates per-advisor payouts, and emails individual statements through the Microsoft Graph API. It runs as a hardened systemd service with duplicate-send protection, atomic logging and certificate-based authentication.</li>
+                <li>A Slack bot (Slack Bolt, Socket Mode) that gives each staff member a private Help Desk channel for their NinjaOne tickets. New messages create tickets, replies in a thread sync back to Ninja as comments, and Slack attachments go onto the ticket. <em>In progress.</em></li>
+                <li>A pipeline that sends Zocks meeting summaries to the meeting host in Slack. The host picks recipients in an interactive menu and the bot emails the summary through Microsoft 365, with reminders if it sits. I used Socket Mode so nothing is exposed to inbound traffic.</li>
+                <li>A payout-automation platform for third-party advisor commissions that reconciles bank credits against provider statements and checks that itemized amounts match before anything is processed. <em>In progress.</em></li>
+                <li>Automated the AdvicePay payout summary, replacing a manual spreadsheet process.</li>
+                <li>Reorganized client files exported from ImageSilo into a standard Box folder structure and file-naming convention that operations staff can parse with Excel formulas.</li>
+              </ul>
+              <h4>IT operations</h4>
+              <ul class="tl-points">
+                <li>Supported the firm-wide rollouts of NinjaOne RMM ticketing and Slack, including drafting the staff communications.</li>
+                <li>Led the Claude Enterprise rollout to the Operations team and deployed a self-hosted LLM.</li>
+                <li>Rolled out KnowBe4 security training.</li>
+                <li>Supported the IT integration of a newly acquired office.</li>
+                <li>Consolidated Microsoft 365 licenses to cut costs.</li>
+                <li>Imaged 15+ computers, securely disposed of old data, and set up equipment for new hires.</li>
+                <li>Administered Exchange Online shared mailboxes and Outlook calendar sharing, and fixed office networking issues at an affiliated firm.</li>
+                <li>Supported the move to NetSuite.</li>
+              </ul>
+              <h4>AI &amp; voice agent</h4>
+              <ul class="tl-points">
+                <li>Built and tested call-handling skills for the Zoom AI Receptionist: urgent trade routing, account-lookup restrictions, Medicare open-enrollment questions with HIPAA guardrails, prospect qualification, scheduling and staff routing.</li>
+                <li>Rewrote an underperforming intake flow after reading real call transcripts. It now collects the caller’s name, callback number and message in one turn instead of several rounds of triage.</li>
+              </ul>
+              <h4>Finance &amp; accounting</h4>
+              <ul class="tl-points">
+                <li>Reconciled QuickBooks against Stripe payouts line by line, including tracking down rounding differences, and handled deposits and journal entries in QuickBooks Desktop.</li>
+                <li>Process monthly third-party advisor payouts across several providers: calculating percentage splits and sending advisor notices.</li>
+                <li>Cross-trained as backup for the firm’s accounting role and wrote a handoff document covering its recurring work: payouts, daily bank monitoring, Stripe billing and AMEX entries.</li>
+              </ul>
+              <h4>Communications &amp; engagement</h4>
+              <ul class="tl-points">
+                <li>On the organizing team for the firm’s employee wellness program. Participation more than doubled from Q2 to Q3 2026. I wrote the announcement emails, fireside-chat summaries and State of the Company slides.</li>
+              </ul>
+            </div>
+          </details>
+        </li>
+        <li class="tl-item">
+          <div class="tl-head"><h3>Lead Painter</h3><span class="org">Painting and restoration company</span></div>
+          <p class="tl-meta">May 2024 – May 2025</p>
+          <ul class="tl-points">
+            <li>Coordinated the crew and trained two new hires; kept customers and management up to date.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <div class="tl-head"><h3>Owner / Operator</h3><span class="org">My own landscaping and mowing business</span></div>
+          <p class="tl-meta">May 2019 – Sep 2023</p>
+          <ul class="tl-points">
+            <li>Found customers through word of mouth, neighborhood fliers and social media; scheduled mowing, landscaping and edging.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" class="hl-butter">
+      <p class="eyebrow">things I’ve made</p>
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-head"><h3>Romulus</h3><span class="tag">available</span></div>
+          <p>A to-do app for my computer and phone with an AI helper that can do tasks for me, like finding flights or filling out forms.</p>
+          <p class="stack">Windows + Android · Electron · JavaScript</p>
+          <div class="btns">
+            <a class="btn" href="https://jamesbobdev-gif.github.io/Romulus/" target="_blank" rel="noopener">Website ↗</a>
+            <a class="btn" href="https://github.com/jamesbobdev-gif/romulus-releases" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Download on GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head"><h3>My Feed</h3><span class="tag">open source</span></div>
+          <p>A YouTube page that shows only new videos from channels I pick. No recommendations, no Shorts.</p>
+          <p class="stack">Runs on my computer · Python · HTML</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/jamesbobdev-gif/yt-feed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code on GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head"><h3>Daily Scroll</h3><span class="tag soon">coming soon</span></div>
+          <p>An app for checking social media on my own terms: YouTube, Instagram, TikTok, Facebook, Twitch and Snapchat in one place, with a daily time limit.</p>
+          <p class="stack">Windows + phone + browser · Node.js · in development</p>
+        </article>
+      </div>
+      <p class="more"><a href="projects/">All projects and what I’ve built at work →</a></p>
+    </section>
+
+    <section id="education" class="hl-lav">
+      <p class="eyebrow">school</p>
+      <h2>Education</h2>
+      <ul class="rows">
+        <li class="row">
+          <div class="row-head"><h3>Bachelor of Business Administration</h3><span class="when">Expected 2028</span></div>
+          <p>Business Economics · Minor in Finance</p>
+        </li>
+        <li class="row">
+          <div class="row-head"><h3>Semester abroad</h3><span class="when">Spring 2026</span></div>
+          <p>Economics</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="involved" class="hl-butter">
+      <p class="eyebrow">outside work</p>
+      <h2>Involvement</h2>
+      <ul class="rows">
+        <li class="row">
+          <div class="row-head"><h3>House Vice President, high school</h3><span class="when">2023 – 2024</span></div>
+          <p>Planned schoolwide events, group lunches and weekly games between houses for 150+ students.</p>
+        </li>
+        <li class="row">
+          <div class="row-head"><h3>Tech volunteer, my church</h3><span class="when">2022 – Present</span></div>
+          <p>Run the livestream, slides and technical production, and help with food drives and visits.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="toolbox" class="hl-rose">
+      <p class="eyebrow">what I work with</p>
+      <h2>Toolbox</h2>
+      <dl class="toolbox">
+        <div class="tb-row">
+          <dt>IT &amp; systems</dt>
+          <dd><span class="chip">Microsoft 365</span> <span class="chip">Exchange Online</span> <span class="chip">Entra ID</span> <span class="chip">Intune</span> <span class="chip">Microsoft Graph</span> <span class="chip">NinjaOne</span> <span class="chip">AWS EC2</span> <span class="chip">systemd</span> <span class="chip">PowerShell</span> <span class="chip">Box</span> <span class="chip">DNS &amp; tenant migrations</span></dd>
+        </div>
+        <div class="tb-row">
+          <dt>Finance</dt>
+          <dd><span class="chip">QuickBooks Desktop</span> <span class="chip">NetSuite</span> <span class="chip">Stripe</span> <span class="chip">AdvicePay</span> <span class="chip">Excel &amp; openpyxl</span> <span class="chip">Excel (MOS Associate)</span></dd>
+        </div>
+        <div class="tb-row">
+          <dt>AI &amp; code</dt>
+          <dd><span class="chip">Python</span> <span class="chip">JavaScript</span> <span class="chip">Node.js</span> <span class="chip">Electron</span> <span class="chip">Slack API (Bolt)</span> <span class="chip">Zoom Virtual Agent</span> <span class="chip">Claude</span> <span class="chip">LLM tooling</span> <span class="chip">n8n</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="contact" class="hl-mint">
+      <p class="eyebrow">say hi</p>
+      <h2>Contact</h2>
+      <p>The quickest way to reach me is email. Want my résumé? Hit the button and I’ll send it over.</p>
+      <!-- The address is put together by script.js so it isn't sitting in the HTML for spam bots. -->
+      <div class="btns">
+        <a class="btn primary" id="resume-request" data-user="me" data-domain="jamesfartro.com" data-subject="Résumé request" href="#">Request my résumé</a>
+        <a class="btn" href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="wrap foot"><span>© <span id="year">2026</span> James Fartro</span><span>Made by hand</span></footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

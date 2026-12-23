@@ -8,15 +8,47 @@
 <title>Page not found · James Fartro</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="preload" href="/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0A14" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<script src="/theme.js"></script>
 </head>
 <body>
-<header class="hero">
-  <p class="mono">Page not found</p>
-  <h1 class="name">404</h1>
-  <p class="lead">This page doesn't exist. <a href="/">Go to the home page →</a></p>
-</header>
-<script src="/script.js"></script>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">James Fartro</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#experience">Experience</a>
+        <a href="/projects/">Projects</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <div class="nav-social">
+        <a href="https://github.com/jamesbobdev-gif" target="_blank" rel="noopener">GitHub</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero hero-sub">
+      <p class="eyebrow"><a href="/">← home</a></p>
+      <h1 class="name">404<span class="dot">.</span></h1>
+      <p class="intro">This page doesn’t exist.</p>
+      <div class="btns">
+        <a class="btn primary" href="/">Go to the home page →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot"><span>© <span id="year">2026</span> James Fartro</span><span>Made by hand</span></footer>
+
+  <script src="/script.js"></script>
 </body>
 </html>
